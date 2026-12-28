@@ -124,3 +124,14 @@ fails until it is pinned.
 | `vposture_unlisted_sockets` | how many |
 | `vposture_source_up{source}` | facts, sockets, secureboot, tpm, cmdline, ssh_audit, cve |
 | `vposture_last_run_timestamp_seconds` | liveness |
+
+## Install
+
+```nix
+inputs.id_vposture.url = "github:Industrial/id_vposture/v0.1.0";
+# then inputs.id_vposture.packages.${system}.default, or overlays.default (pkgs.id_vposture)
+```
+
+or `cargo install id_vposture` (the binary is `vposture`). Extracted with its history from
+[nixos-dotfiles](https://github.com/Industrial/nixos-dotfiles) `rust/tools/vposture`, whose
+features still configure and run it.

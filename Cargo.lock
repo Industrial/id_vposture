@@ -457,6 +457,18 @@ dependencies = [
 ]
 
 [[package]]
+name = "id_vposture"
+version = "0.1.0"
+dependencies = [
+ "id_effect",
+ "id_effect_cli",
+ "serde",
+ "serde_json",
+ "voltaic-diag",
+ "voltaic-driver",
+]
+
+[[package]]
 name = "is_ci"
 version = "1.2.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -1076,18 +1088,6 @@ dependencies = [
  "voltaic-ast",
  "voltaic-diag",
  "voltaic-lexer",
-]
-
-[[package]]
-name = "vposture"
-version = "0.1.0"
-dependencies = [
- "id_effect",
- "id_effect_cli",
- "serde",
- "serde_json",
- "voltaic-diag",
- "voltaic-driver",
 ]
 
 [[package]]
