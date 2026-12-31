@@ -17,8 +17,8 @@ build = "build.rs"
 
 [dependencies]
 # One id_effect version per build (types do not unify): pinned exactly.
-id_effect = "=0.14.0"
-id_effect_cli = "=0.14.0"
+id_effect = "=0.13.0"
+id_effect_cli = "=0.13.0"
 # The facts, the scorecard, the baseline, ssh-audit's and vci's JSON.
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
