@@ -1,6 +1,6 @@
 [package]
 name = "id_vposture"
-version = "0.1.4"
+version = "0.1.5"
 edition = "2024"
 authors = ["Industrial <tom.wieland@gmail.com>"]
 description = "Per-host security scorecard: declared posture from the evaluated config, observed posture on the host, a never-regress gate and an exposure allowlist (GH-347, GH-351)"
